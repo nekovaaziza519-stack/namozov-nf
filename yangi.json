@@ -1,0 +1,156 @@
+{
+ "versiya": "1.2.1",
+ "yangi": {
+  "uz": "Yangilanish endi internetdan keladi. Vidjet, skrinshot va NF Store yaxshilandi.",
+  "ru": "Обновления теперь приходят по интернету. Улучшены виджеты, скриншоты и NF Store.",
+  "en": "Updates now arrive online. Improved widgets, screenshots and NF Store."
+ },
+ "ozgarish": [
+  {
+   "ik": "vidjet",
+   "uz": [
+    "Vidjetlar",
+    "Bosh ekranga soat, ob-havo, taqvim va batareya qo‘yasiz"
+   ],
+   "ru": [
+    "Виджеты",
+    "Часы, погода, календарь и батарея на домашнем экране"
+   ],
+   "en": [
+    "Widgets",
+    "Clock, weather, calendar and battery on your home screen"
+   ]
+  },
+  {
+   "ik": "skrin",
+   "uz": [
+    "Skrinshot",
+    "3 barmoq bilan suring yoki ovoz + yoqish tugmasini bosing"
+   ],
+   "ru": [
+    "Скриншот",
+    "Проведите тремя пальцами или нажмите громкость + питание"
+   ],
+   "en": [
+    "Screenshots",
+    "Swipe with three fingers or press volume up + power"
+   ]
+  },
+  {
+   "ik": "dokon",
+   "uz": [
+    "NF Store",
+    "Dastur va o‘yinlar endi bitta joyda"
+   ],
+   "ru": [
+    "NF Store",
+    "Приложения и игры теперь в одном месте"
+   ],
+   "en": [
+    "NF Store",
+    "Apps and games now live in one place"
+   ]
+  },
+  {
+   "ik": "yangi",
+   "uz": [
+    "O‘zi yangilanadi",
+    "Yangi versiya chiqsa, tepadan xabar keladi"
+   ],
+   "ru": [
+    "Обновления сами",
+    "Когда выйдет новая версия, придёт уведомление"
+   ],
+   "en": [
+    "Updates by itself",
+    "You’ll get a notification when a new version is out"
+   ]
+  }
+ ],
+ "fayllar": [
+  {
+   "pkg": "uz.nf",
+   "kod": 14,
+   "fayl": "uz.nf-14.apk",
+   "hajm": 13968553,
+   "sha": "8c19fd772589186cafe35240ae050a4fbef62545e737a792d5c52c31941cdb91",
+   "qism": [
+    "uz.nf-14.apk.00",
+    "uz.nf-14.apk.01",
+    "uz.nf-14.apk.02",
+    "uz.nf-14.apk.03",
+    "uz.nf-14.apk.04"
+   ]
+  },
+  {
+   "pkg": "uz.nf.aloqa",
+   "kod": 3,
+   "fayl": "uz.nf.aloqa-3.apk",
+   "hajm": 512051,
+   "sha": "2dd01c94eba3b6296aa18db6b1c48b39ba3d263e7ea9d166f471c1fbe2b9c264"
+  },
+  {
+   "pkg": "uz.nf.galereya",
+   "kod": 3,
+   "fayl": "uz.nf.galereya-3.apk",
+   "hajm": 450611,
+   "sha": "5cab313f87aea74679a1018bd916420cdc5a2a648304b4f9113fdb71b466ecc7"
+  },
+  {
+   "pkg": "uz.nf.soat",
+   "kod": 3,
+   "fayl": "uz.nf.soat-3.apk",
+   "hajm": 409651,
+   "sha": "94da7ea5ed21875fb34d5a5bc7c1bbe526aea75166b85628bf499740f211f2bb"
+  },
+  {
+   "pkg": "uz.nf.hisob",
+   "kod": 3,
+   "fayl": "uz.nf.hisob-3.apk",
+   "hajm": 380979,
+   "sha": "97f22fa21f0165c09628e6a8657afe865ddc815335e88679668cd21b956b6a5b"
+  },
+  {
+   "pkg": "uz.nf.qayd",
+   "kod": 3,
+   "fayl": "uz.nf.qayd-3.apk",
+   "hajm": 385075,
+   "sha": "4a1038d68dd516347c630ac5dbfc80228b0084f78c18a3975168108cd207afb6"
+  },
+  {
+   "pkg": "uz.nf.taqvim",
+   "kod": 3,
+   "fayl": "uz.nf.taqvim-3.apk",
+   "hajm": 389171,
+   "sha": "a9fa73915796d579896a1ae0f7c4537effcbf98431d02ef7c841f6107c4fdd3f"
+  },
+  {
+   "pkg": "uz.nf.dikto",
+   "kod": 3,
+   "fayl": "uz.nf.dikto-3.apk",
+   "hajm": 385075,
+   "sha": "4692939024dabc306510612bcd78e691a9089447be790d2e5d8d60d1ed78055c"
+  },
+  {
+   "pkg": "uz.nf.musiqa",
+   "kod": 3,
+   "fayl": "uz.nf.musiqa-3.apk",
+   "hajm": 397363,
+   "sha": "fd90f2d67275550dcdcc5f235b13b4035f79b70a238ea4d62fd335d63c1c066c"
+  },
+  {
+   "pkg": "uz.nf.obhavo",
+   "kod": 3,
+   "fayl": "uz.nf.obhavo-3.apk",
+   "hajm": 389171,
+   "sha": "0fdeca8365e4c16206268639367c1ed02c6393f6d14a9ba118dd11ec40fd00e4"
+  },
+  {
+   "pkg": "uz.nf.dokon",
+   "kod": 3,
+   "fayl": "uz.nf.dokon-3.apk",
+   "hajm": 668044,
+   "sha": "7e97568d2cd8249f74e2905e22971bbb0176d187a0f24c414fb72abab071b6dc"
+  }
+ ]
+}
