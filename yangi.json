@@ -1,11 +1,26 @@
 {
- "versiya": "1.3.1",
+ "versiya": "1.4.1",
  "yangi": {
-  "uz": "Ikonkalar toza chiqadi, takror belgilar yo‘qoldi, qulf ekrani va qorong‘i rejim yangilandi",
-  "ru": "Иконки стали чище, дубли убраны, обновлены экран блокировки и тёмный режим",
-  "en": "Cleaner icons, no duplicates, updated Lock Screen and dark mode"
+  "uz": "Endi yangilanish ruxsat so‘ramaydi, bir marta bosasiz",
+  "ru": "Обновления теперь без лишних запросов, одно нажатие",
+  "en": "Updates now need just one tap, no prompts"
  },
  "ozgarish": [
+  {
+   "ik": "yangi",
+   "uz": [
+    "Yangilanish",
+    "Ruxsat so‘ramaydi: bosasiz, logo chiqadi, chiziq to‘ladi va tayyor"
+   ],
+   "ru": [
+    "Обновление",
+    "Без лишних запросов: нажали, появился логотип, полоска заполнилась — готово"
+   ],
+   "en": [
+    "Updates",
+    "No more prompts: tap once, watch the logo and bar, done"
+   ]
+  },
   {
    "ik": "ikon",
    "uz": [
@@ -100,16 +115,16 @@
  "fayllar": [
   {
    "pkg": "uz.nf",
-   "kod": 16,
-   "fayl": "uz.nf-16.apk",
+   "kod": 19,
+   "fayl": "uz.nf-19.apk",
    "hajm": 13779438,
-   "sha": "075ada2af415a5a31ebada9fdfd74885f320634852fe92ac7ecbdbb7b57e8639",
+   "sha": "4b4fcfbb51e918e9a6efb432ce4dafd89847f63cd09bc4a710cd4eb4745fdaf5",
    "qism": [
-    "uz.nf-16.apk.00",
-    "uz.nf-16.apk.01",
-    "uz.nf-16.apk.02",
-    "uz.nf-16.apk.03",
-    "uz.nf-16.apk.04"
+    "uz.nf-19.apk.00",
+    "uz.nf-19.apk.01",
+    "uz.nf-19.apk.02",
+    "uz.nf-19.apk.03",
+    "uz.nf-19.apk.04"
    ]
   },
   {
@@ -128,10 +143,10 @@
   },
   {
    "pkg": "uz.nf.soat",
-   "kod": 3,
-   "fayl": "uz.nf.soat-3.apk",
-   "hajm": 409651,
-   "sha": "94da7ea5ed21875fb34d5a5bc7c1bbe526aea75166b85628bf499740f211f2bb"
+   "kod": 4,
+   "fayl": "uz.nf.soat-4.apk",
+   "hajm": 413747,
+   "sha": "7129b461634f27d2ad82ecd3a5106a6d3e619b15b7316401f68a1040ee4ade45"
   },
   {
    "pkg": "uz.nf.hisob",
