@@ -1,85 +1,115 @@
 {
- "versiya": "1.2.1",
+ "versiya": "1.3",
  "yangi": {
-  "uz": "Yangilanish endi internetdan keladi. Vidjet, skrinshot va NF Store yaxshilandi.",
-  "ru": "Обновления теперь приходят по интернету. Улучшены виджеты, скриншоты и NF Store.",
-  "en": "Updates now arrive online. Improved widgets, screenshots and NF Store."
+  "uz": "Yangi ko‘rinish, qorong‘i rejim, chuqurlikli qulf ekrani",
+  "ru": "Новый вид, тёмный режим, экран блокировки с глубиной",
+  "en": "New look, dark mode, Lock Screen with depth"
  },
  "ozgarish": [
   {
-   "ik": "vidjet",
+   "ik": "ikon",
    "uz": [
-    "Vidjetlar",
-    "Bosh ekranga soat, ob-havo, taqvim va batareya qo‘yasiz"
+    "Yangi ikonkalar",
+    "20 ta yangi belgi. Yorug‘, tungi, shaffof va bir tusli ko‘rinish"
    ],
    "ru": [
-    "Виджеты",
-    "Часы, погода, календарь и батарея на домашнем экране"
+    "Новые значки",
+    "20 новых значков: светлые, тёмные, прозрачные и в один тон"
    ],
    "en": [
-    "Widgets",
-    "Clock, weather, calendar and battery on your home screen"
+    "New icons",
+    "20 new icons in light, dark, clear and tinted styles"
    ]
   },
   {
-   "ik": "skrin",
+   "ik": "tun",
    "uz": [
-    "Skrinshot",
-    "3 barmoq bilan suring yoki ovoz + yoqish tugmasini bosing"
+    "Qorong‘i rejim",
+    "Kechqurun o‘zi yoqiladi, oboy ham to‘qlashadi"
    ],
    "ru": [
-    "Скриншот",
-    "Проведите тремя пальцами или нажмите громкость + питание"
+    "Тёмный режим",
+    "Включается сам вечером, обои тоже темнеют"
    ],
    "en": [
-    "Screenshots",
-    "Swipe with three fingers or press volume up + power"
+    "Dark mode",
+    "Turns on by itself in the evening and dims the wallpaper"
    ]
   },
   {
-   "ik": "dokon",
+   "ik": "qulf",
    "uz": [
-    "NF Store",
-    "Dastur va o‘yinlar endi bitta joyda"
+    "Qulf ekrani",
+    "Soat cho‘zilib, tog‘ yoki bino orqasiga o‘tadi. Shrifti, rangi va vidjetlari almashadi"
    ],
    "ru": [
-    "NF Store",
-    "Приложения и игры теперь в одном месте"
+    "Экран блокировки",
+    "Часы вытягиваются и уходят за гору или здание. Меняйте шрифт, цвет и виджеты"
    ],
    "en": [
-    "NF Store",
-    "Apps and games now live in one place"
+    "Lock Screen",
+    "The clock stretches behind mountains and buildings. Change its font, color and widgets"
    ]
   },
   {
-   "ik": "yangi",
+   "ik": "oboy",
    "uz": [
-    "O‘zi yangilanadi",
-    "Yangi versiya chiqsa, tepadan xabar keladi"
+    "Oboylar",
+    "Yangi oboylar, kattalashtirish, surish va rang uslublari"
    ],
    "ru": [
-    "Обновления сами",
-    "Когда выйдет новая версия, придёт уведомление"
+    "Обои",
+    "Новые обои, масштаб, положение и цветовые стили"
    ],
    "en": [
-    "Updates by itself",
-    "You’ll get a notification when a new version is out"
+    "Wallpapers",
+    "New wallpapers with zoom, position and color styles"
+   ]
+  },
+  {
+   "ik": "markaz",
+   "uz": [
+    "Boshqaruv markazi",
+    "Tugmalarini o‘zingiz tanlaysiz"
+   ],
+   "ru": [
+    "Центр управления",
+    "Выбирайте кнопки сами"
+   ],
+   "en": [
+    "Control Center",
+    "Choose your own controls"
+   ]
+  },
+  {
+   "ik": "joy",
+   "uz": [
+    "Bosh ekran",
+    "Ikonkani istalgan joyga qo‘ying, keraksizini Maxfiy papkaga yashiring"
+   ],
+   "ru": [
+    "Главный экран",
+    "Ставьте значки куда угодно, а лишние прячьте в папку «Скрытые»"
+   ],
+   "en": [
+    "Home Screen",
+    "Place icons anywhere and hide apps in the Hidden folder"
    ]
   }
  ],
  "fayllar": [
   {
    "pkg": "uz.nf",
-   "kod": 14,
-   "fayl": "uz.nf-14.apk",
-   "hajm": 13968553,
-   "sha": "8c19fd772589186cafe35240ae050a4fbef62545e737a792d5c52c31941cdb91",
+   "kod": 15,
+   "fayl": "uz.nf-15.apk",
+   "hajm": 13779438,
+   "sha": "71494f521ab1c02eeddb794e6d71abc55a8f0cd01fbee1fd3f2f41f8f55af179",
    "qism": [
-    "uz.nf-14.apk.00",
-    "uz.nf-14.apk.01",
-    "uz.nf-14.apk.02",
-    "uz.nf-14.apk.03",
-    "uz.nf-14.apk.04"
+    "uz.nf-15.apk.00",
+    "uz.nf-15.apk.01",
+    "uz.nf-15.apk.02",
+    "uz.nf-15.apk.03",
+    "uz.nf-15.apk.04"
    ]
   },
   {
