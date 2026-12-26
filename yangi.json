@@ -1,9 +1,9 @@
 {
- "versiya": "1.3",
+ "versiya": "1.3.1",
  "yangi": {
-  "uz": "Yangi ko‘rinish, qorong‘i rejim, chuqurlikli qulf ekrani",
-  "ru": "Новый вид, тёмный режим, экран блокировки с глубиной",
-  "en": "New look, dark mode, Lock Screen with depth"
+  "uz": "Ikonkalar toza chiqadi, takror belgilar yo‘qoldi, qulf ekrani va qorong‘i rejim yangilandi",
+  "ru": "Иконки стали чище, дубли убраны, обновлены экран блокировки и тёмный режим",
+  "en": "Cleaner icons, no duplicates, updated Lock Screen and dark mode"
  },
  "ozgarish": [
   {
@@ -100,16 +100,16 @@
  "fayllar": [
   {
    "pkg": "uz.nf",
-   "kod": 15,
-   "fayl": "uz.nf-15.apk",
+   "kod": 16,
+   "fayl": "uz.nf-16.apk",
    "hajm": 13779438,
-   "sha": "71494f521ab1c02eeddb794e6d71abc55a8f0cd01fbee1fd3f2f41f8f55af179",
+   "sha": "075ada2af415a5a31ebada9fdfd74885f320634852fe92ac7ecbdbb7b57e8639",
    "qism": [
-    "uz.nf-15.apk.00",
-    "uz.nf-15.apk.01",
-    "uz.nf-15.apk.02",
-    "uz.nf-15.apk.03",
-    "uz.nf-15.apk.04"
+    "uz.nf-16.apk.00",
+    "uz.nf-16.apk.01",
+    "uz.nf-16.apk.02",
+    "uz.nf-16.apk.03",
+    "uz.nf-16.apk.04"
    ]
   },
   {
