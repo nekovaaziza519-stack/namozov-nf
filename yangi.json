@@ -1,11 +1,26 @@
 {
- "versiya": "1.4.1",
+ "versiya": "1.5.1",
  "yangi": {
-  "uz": "Endi yangilanish ruxsat so‘ramaydi, bir marta bosasiz",
-  "ru": "Обновления теперь без лишних запросов, одно нажатие",
-  "en": "Updates now need just one tap, no prompts"
+  "uz": "Ovozli yordamchi: ob-havo, kurs va istalgan savolga to‘liq javob",
+  "ru": "Голосовой помощник: погода, курс и полные ответы на любые вопросы",
+  "en": "Voice assistant: weather, rates and full answers to any question"
  },
  "ozgarish": [
+  {
+   "ik": "yangi",
+   "uz": [
+    "Ovozli yordamchi",
+    "Orolchani bosib turing va so‘rang: ob-havo, kurs, budilnik, istalgan savol"
+   ],
+   "ru": [
+    "Голосовой помощник",
+    "Удерживайте островок и спросите: погода, курс, будильник, любой вопрос"
+   ],
+   "en": [
+    "Voice assistant",
+    "Hold the island and ask: weather, rates, alarms, anything"
+   ]
+  },
   {
    "ik": "yangi",
    "uz": [
@@ -115,16 +130,16 @@
  "fayllar": [
   {
    "pkg": "uz.nf",
-   "kod": 19,
-   "fayl": "uz.nf-19.apk",
-   "hajm": 13779438,
-   "sha": "4b4fcfbb51e918e9a6efb432ce4dafd89847f63cd09bc4a710cd4eb4745fdaf5",
+   "kod": 22,
+   "fayl": "uz.nf-22.apk",
+   "hajm": 13844974,
+   "sha": "37f69e9bb9b6915ab85a3bfab7b41800e26c0ecc6cee003fa9c96d9a16e9a51f",
    "qism": [
-    "uz.nf-19.apk.00",
-    "uz.nf-19.apk.01",
-    "uz.nf-19.apk.02",
-    "uz.nf-19.apk.03",
-    "uz.nf-19.apk.04"
+    "uz.nf-22.apk.00",
+    "uz.nf-22.apk.01",
+    "uz.nf-22.apk.02",
+    "uz.nf-22.apk.03",
+    "uz.nf-22.apk.04"
    ]
   },
   {
